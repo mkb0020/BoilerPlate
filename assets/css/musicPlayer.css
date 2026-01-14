@@ -1,0 +1,140 @@
+/* MUSIC PLAYER */
+
+    .player-container {
+      background: linear-gradient(135deg, rgba(164, 90, 255, 0), rgba(164, 90, 255, 0));
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 10px;
+    }
+
+    .player-container h1 {
+      text-align: center;
+      font-size: 2rem;
+      color: #67FEBD;
+      margin-bottom: 0.5px;
+      text-transform: uppercase;
+      text-shadow: 0 0 7px #0000002f;
+    }
+
+    .now-playing {
+      text-align: center;
+      margin-bottom: 7px;
+      font-size: 1.1rem;
+      color: var(--White);
+      text-shadow: 0 0 5px #0000008a;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      margin: 7px 0;
+    }
+
+    .controls button {
+      background: linear-gradient(-45deg, #2A3439, #657383);
+      border: 2px solid var(--PlanksPink);
+      color: white;
+      padding: 7px 20px;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 0 10px #830CDE;
+    }
+
+    .controls button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #830CDE;
+    }
+
+    .progress {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 10px;
+    }
+
+    .progress input { flex: 1; }
+
+    .volume { text-align: center; margin-top: 10px; }
+
+    .playlist {
+      margin-top: 5px;
+      padding: 5px;
+      list-style: none;
+      overflow-y: auto;
+      background: transparent;
+    }
+
+    .playlist li {
+      padding: 5px 15px;
+      margin-bottom: 5px;
+      border: 1px solid var(--PlanksPink);
+      border-radius: 20px;
+      background: var(--VortexViolet);
+      cursor: pointer;
+      text-align: center;
+      font-size: 0.85rem;
+      transition: all 0.25s ease;
+    }
+
+    .playlist li:hover {
+      background: var(--AlphaAqua);
+      box-shadow: 0 0 25px var(--AlphaAqua);
+    }
+
+    .playlist .section-header {
+      background: linear-gradient(45deg, var(--DarkCooGray), var(--DarkCooGray));
+      color: white;
+      font-size: 1rem;
+      text-align: center;
+      padding: 7px;
+      margin: 7px 0 7px;
+      border-radius: 12px;
+      pointer-events: none;
+      box-shadow: 0 0 20px var(--VortexGlow2);
+      border: none;
+    }
+
+
+    .playlist::-webkit-scrollbar {
+      width: 10px;                     
+    }
+
+    .playlist::-webkit-scrollbar-track {
+      background: rgba(0, 0, 0, 0.3);    
+      border-radius: 10px;
+      box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.5);
+    }
+
+    .playlist::-webkit-scrollbar-thumb {
+      background: linear-gradient(135deg, var(--PlanksPink), #830CDE); 
+      border-radius: 10px;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 
+        0 0 15px rgba(255, 105, 180, 0.8),
+        0 0 25px rgba(131, 12, 222, 0.6);
+    }
+
+    .playlist::-webkit-scrollbar-thumb:hover {
+      background: linear-gradient(135deg, var(--PlanksPink), var(--HiggsHotPink));
+      box-shadow: 
+        0 0 20px rgba(255, 105, 180, 1),
+        0 0 35px rgba(199, 21, 133, 0.8);
+      transform: scale(1.05);
+    }
+
+    .playlist {
+      scrollbar-width: thin;
+      scrollbar-color: var(--PlanksPink) #2a0038;
+    }
+
+    .Niels {
+      width: 90px;
+      height: 90px;
+      object-fit: contain;
+      margin: 0px auto;
+      display: block;
+      margin-top: 10px;
+    }

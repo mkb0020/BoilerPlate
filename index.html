@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/basic.css">
+  <link rel="stylesheet" href="assets/css/dreamy.css">
+  <link rel="stylesheet" href="assets/css/nav.css">
+  <link rel="stylesheet" href="assets/css/modals.css">
+  <link rel="stylesheet" href="assets/css/musicPlayer.css">
+  <link rel="stylesheet" href="assets/css/trinkets.css"> <!--DON'T USE WITH CANVAS.CSS-->
+  <link rel="stylesheet" href="assets/css/canvas.css">
+  <title>PAGE TITLE</title>
+</head>
+<body>
+<div class="dreamy-overlay"></div>
+
+<div class="content-wrapper">
+  <div class="background-gradient"></div>
+  <div class="waves">
+        <svg id="wave1" viewBox="0 0 3000 600" preserveAspectRatio="none">
+          <path d="M0,350 Q500,150 1000,350 T2000,350 T3000,350 L3000,600 L0,600 Z" fill="#4b0082" opacity="0.9"/>
+        </svg>
+        <svg id="wave2" viewBox="0 0 3000 600" preserveAspectRatio="none">
+          <path d="M0,380 Q500,200 1000,380 T2000,380 T3000,380 L3000,600 L0,600 Z" fill="#c71585" opacity="0.8"/>
+        </svg>
+        <svg id="wave3" viewBox="0 0 3000 600" preserveAspectRatio="none">
+          <path d="M0,400 Q333,200 666,400 T1333,400 T2000,400 T2333,400 T2666,400 T3000,400 L3000,600 L0,600 Z" fill="#ff69b4" opacity="0.75"/>
+        </svg>
+        <svg id="wave4" viewBox="0 0 3000 600" preserveAspectRatio="none">
+          <path d="M0,420 Q750,250 1500,420 T3000,420 L3000,600 L0,600 Z" fill="#db7093" opacity="0.7"/>
+        </svg>
+        <svg id="wave5" viewBox="0 0 3000 600" preserveAspectRatio="none">
+          <path d="M0,300 Q250,150 500,300 T1000,300 T1500,300 T2000,300 T2500,300 T3000,300 L3000,600 L0,600 Z" fill="#ff69b4" opacity="0.5"/>
+        </svg>
+        <svg id="wave6" viewBox="0 0 3000 600" preserveAspectRatio="none">
+          <path d="M0,250 Q600,100 1200,250 T2400,250 L3000,250 L3000,600 L0,600 Z" fill="#e066ff" opacity="0.4"/>
+        </svg>
+  </div>
+
+  <nav class="navbar">
+      <div class="nav-container">
+        
+        <div class="left-dropdown"><!-- LEFT DROPDOWN MENU -->
+          <button class="menu-trigger" aria-label="Menu">
+            <img src="/assets/images/niels/Niels2.png" alt="Menu" class="home-icon">
+          </button>
+
+          <div class="left-menu">
+            <a href="https://mkb0020.vercel.app/" class="menu-item">Home</a>
+            <a href="https://mkb0020.github.io/" class="menu-item">Javascript Projects</a>
+            <a href="https://mkb0020.github.io/Toolkit.html" class="menu-item">Schrödinger's Toolbox</a>
+            <a href="https://mkb0020.onrender.com/resume" class="menu-item">Resume</a>
+            <!--<a href="https://mkb0020.onrender.com/contact" class="menu-item">Contact</a>-->
+            <a href="https://mkb0020.vercel.app/comments" class="menu-item">Guestbook</a>
+            <a href="https://mkb0020.vercel.app/game-testing" class="menu-item">CATastrophe 2 Feedback</a>
+
+            <div class="social-links">
+              <a href="https://www.youtube.com/@mkb0020" target="_blank" aria-label="YouTube">
+                <img src="/assets/images/icons/youtube-icon.png" alt="YouTube" class="social-icon">
+              </a>
+            
+              <a href="https://www.linkedin.com/in/mkb0020/" target="_blank" aria-label="LinkedIn">
+                <img src="/assets/images/icons/linkedin-icon.png" alt="LinkedIn" class="social-icon">
+              </a>
+
+              <a href="https://mkb0020.github.io/MKLambda.html" target="_blank" aria-label="Github">
+                <img src="/assets/images/icons/music-icon.png" alt="Github" class="social-icon">
+              </a>
+
+              <a href="https://github.com/mkb0020" target="_blank" aria-label="GitHub">
+                <img src="/assets/images/icons/github-icon.png" alt="GitHub" class="social-icon">
+              </a>
+
+              <a href="https://mkb0020.itch.io" target="_blank" aria-label="Itch.io">
+                <img src="/assets/images/icons/itchio-icon.png" alt="Itch.io" class="social-icon">
+              </a>
+            </div>
+          </div>
+        </div>
+
+      
+        <a href="https://mkb0020.github.io">
+              <div class="logo">♡ mkb0020</div>  <!-- CENTER LOGO -->
+          </a>
+  
+        <div class="help-dropdown"> <!-- RIGHT HELP DROPDOWN -->
+          <button class="help-icon" id="helpBtn" aria-label="Help Menu">
+            <div class="question-mark">?</div>
+          </button>
+          
+          <div class="dropdown-menu" id="dropdownMenu">
+            <button id="openModal1">MODAL 1</button>
+            <button id="openModal2">MODAL 2</button>
+            <a href="https://mkb0020.vercel.app/support" class="menu-item">Report an Issue</a>
+          </div>
+        </div>
+      </div>
+  </nav>
+
+  <section>
+    <div class="canvas-container">
+              <canvas id="landscapeCanvas" width="1000" height="480"></canvas>
+    </div>
+
+
+    <div class="canvas-container">
+          <canvas id="mobileCanvas"></canvas>
+    </div>
+
+    <div class="row-container">
+            <img src="/assets/images/arcadeVibe3.png" alt="FULL WIDTH IMAGE" class="FullWidthImage">
+            <div class="FullWidthImage-text">
+              <img src="/assets/images/arcadeVibe2.png" alt="SMALL IMAGE" class="FullWidthImage-Small">
+              <h2>FULL WIDTH IMAGE</h2>
+              <a href="https://mkb0020.itch.io/arcade-vibe" class="FullWidthImage-btn">♡ BUTTON ♡</a>
+            </div>
+    </div>
+
+    <footer><p>&copy; 2026 mkb0020. ALL RIGHTS RESERVED.</p></footer>
+  </section>
+</div>
+
+<div id="modal1" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title">MODAL</h1>
+        <button class="modal-close" id="closeModal">X</button>
+      </div>
+      <div class="modal-body">
+          <!-- PLACEHOLDER-->
+      </div>
+    </div>
+</div>
+
+<div id="modal2" class="modal">
+    <div class="modal-content" style="max-height:90vh; overflow-y:auto;">
+      <div class="modal-header">
+        <h1 class="modal-title">MODAL 2</h1>
+        <button class="modal-close" id="closeModal2">X</button>
+      </div>
+      <div class="modal-body guide-body">
+        <h3>PLACEHOLDER</h3>
+        <div style="text-align:center; margin:30px 0;">
+          <button id="closeModa2Bottom" class="btn-quantum-pulse">CLOSE</button>
+        </div>
+      </div>
+    </div>
+</div>
+
+<div id="kofi-float">
+    <a href="https://ko-fi.com/mkb0020" target="_blank" rel="noopener noreferrer">
+      <img src="assets/images/tipjar.png" alt="Support me on Ko-fi">
+      <div class="hearts">
+        <div class="heart" style="--delay: 0s; --drift: -20px;">❤️</div>
+        <div class="heart" style="--delay: 0.5s; --drift: 15px;">💖</div>
+        <div class="heart" style="--delay: 1s; --drift: -10px;">💕</div>
+        <div class="heart" style="--delay: 1.5s; --drift: 20px;">❤️</div>
+        <div class="heart" style="--delay: 2s; --drift: -15px;">💗</div>
+        <div class="heart" style="--delay: 2.5s; --drift: 10px;">💖</div>
+      </div>
+    </a>
+</div>
+
+<div id="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+    <a href="javascript:void(0);" class="button-container" aria-label="Scroll to top">
+      <img src="assets/images/top.png" alt="Scroll to top">
+    </a>
+</div>
+
+<script src="js/basic.js"></script>
+
+<script>
+    const starsDiv = document.getElementById('stars');
+    for (let i = 0; i < 200; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.width = star.style.height = Math.random() * 2 + 1 + 'px';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.animationDelay = Math.random() * 4 + 's';
+      starsDiv.appendChild(star);
+    }
+</script>
+</body>
+</html>
